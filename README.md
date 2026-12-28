@@ -1,3 +1,9 @@
+## Live Demo
+
+[View Dashboard](https://maroofsofi03.github.io/filesure-company-story/)
+
+[View Automated Tests](https://maroofsofi03.github.io/filesure-company-story/tests/index.html)
+
 # FileSure — Company Story
 
 A responsive, browser-based dashboard that transforms
@@ -31,10 +37,7 @@ are fictional.
 - CSS3
 - JavaScript ES modules
 - JSON
-- GitHub Pages (planned deployment)
-
-The project does not require a backend, database,
-external chart library or paid API.
+- - GitHub Pages
 
 ## System Architecture
 
