@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A company's journey through its financial records and corporate filings.">
+
+    <title>FileSure | Company Story</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <div class="nav-container">
+
+            <a class="brand" href="#">FileSure<span>.</span></a>
+
+            <nav aria-label="Main navigation">
+                <a href="#overview">Overview</a>
+                <a href="#financials">Financials</a>
+                <a href="#timeline">Timeline</a>
+                <a href="#data-quality">Data quality</a>
+            </nav>
+
+            <a class="download-btn"
+               href="data/filings.json"
+               download>
+                Download JSON
+            </a>
+
+        </div>
+    </header>
+
+    <main class="container">
+
+        <!-- Company overview -->
+        <section id="overview" class="company-header">
+
+            <p class="eyebrow">Company Story / Fictional Data</p>
+
+            <h1 id="company-name">Company Story</h1>
+
+            <p id="company-meta"></p>
+
+            <p id="status" role="status">
+                Loading company filings...
+            </p>
+
+        </section>
+
+        <!-- Financial KPI cards -->
+        <section class="stats-grid" aria-label="Financial summary">
+
+            <article class="stat-card">
+                <p>Latest annual revenue</p>
+                <h2 id="latest-revenue">—</h2>
+                <span id="revenue-year"></span>
+            </article>
+
+            <article class="stat-card">
+                <p>Latest annual profit</p>
+                <h2 id="latest-profit">—</h2>
+                <span id="profit-year"></span>
+            </article>
+
+            <article class="stat-card">
+                <p>Profit margin</p>
+                <h2 id="profit-margin">—</h2>
+            </article>
+
+            <article class="stat-card">
+                <p>Unique filings</p>
+                <h2 id="filing-count">—</h2>
+                <span id="filing-detail"></span>
+            </article>
+
+        </section>
+
+        <!-- Business summary -->
+        <section class="summary-card">
+
+            <h2>The company in a minute</h2>
+
+            <p id="company-summary">
+                Loading company summary...
+            </p>
+
+        </section>
+
+        <!-- Financial performance -->
+        <section id="financials" class="section">
+
+            <h2>Financial performance</h2>
+            <p class="section-description">
+                Annual reported revenue and profit in ₹ lakhs.
+            </p>
+
+            <div class="chart-grid">
+
+                <article class="chart-card">
+                    <h3>Revenue growth</h3>
+                    <div id="revenue-chart"></div>
+                </article>
+
+                <article class="chart-card">
+                    <h3>Profit and loss</h3>
+                    <div id="profit-chart"></div>
+                </article>
+
+            </div>
+
+            <div class="table-container">
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th scope="col">Financial year</th>
+                            <th scope="col">Revenue (₹ L)</th>
+                            <th scope="col">Profit (₹ L)</th>
+                            <th scope="col">Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="financial-table"></tbody>
+                </table>
+
+            </div>
+
+        </section>
+
+        <!-- Company timeline -->
+        <section id="timeline" class="section">
+
+            <h2>Company journey</h2>
+
+            <p class="section-description">
+                Accounts and annual returns are grouped by reporting year.
+                Other events are grouped by filing date within the April–March financial year.
+            </p>
+
+            <div id="timeline-container"></div>
+
+        </section>
+
+        <!-- Data quality -->
+        <section id="data-quality" class="section">
+
+            <h2>Data quality and transparency</h2>
+
+            <p class="section-description">
+                Detected issues, cleaning decisions and records
+                that require further verification.
+            </p>
+
+            <div id="quality-report"></div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>FileSure take-home project · Fictional company data</p>
+        <p>Developed by Maroof Mushtaq Sofi</p>
+    </footer>
+
+    <script type="module" src="js/app.js"></script>
+
+</body>
+</html>

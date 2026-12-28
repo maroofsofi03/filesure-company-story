@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FileSure Tests</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f7f6;
+            padding: 25px;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        li {
+            background: white;
+            padding: 12px;
+            margin: 6px 0;
+            border-radius: 5px;
+        }
+
+        .pass {
+            color: green;
+        }
+
+        .fail {
+            color: red;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>FileSure Automated Tests</h1>
+
+    <h2 id="result" role="status">Running tests...</h2>
+
+    <ol id="test-results"></ol>
+
+    <script type="module" src="dataProcessor.test.js"></script>
+</body>
+</html>
